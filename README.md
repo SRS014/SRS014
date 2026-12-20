@@ -22,11 +22,11 @@ Sohan is a Power Platform Developer and Solution Builder who designs and builds 
 From **The Fusion Platform by Sohan**: practical Power Platform insights, tutorials and architecture thinking.
 
 <!-- POSTS:START -->
+- [No signal in the lift shaft: what happens to the request?](https://srs014.github.io/writing/offline-site-requests-no-signal/) · 19 December 2026
 - [Fix your HR policies before you ground the agent](https://srs014.github.io/writing/hr-faq-agent-grounding-over-generation/) · 16 December 2026
 - [The model can fill in your form. Let the topic run it.](https://srs014.github.io/writing/purchase-request-agent-model-fills-the-form/) · 16 December 2026
 - [When to Use Code Components in Canvas Apps](https://thefusionplatform.wordpress.com/2026/10/19/when-to-use-code-components-in-canvas-apps/) · 19 October 2026
 - [Learning pro-code isn’t leaving low-code](https://thefusionplatform.wordpress.com/2026/10/17/learning-pro-codeisnt-leavinglow-code/) · 17 October 2026
-- [Stuck on a Power Platform build? Open the right tool](https://thefusionplatform.wordpress.com/2026/10/14/stuck-on-a-power-platform-build-open-the-right-tool/) · 14 October 2026
 <!-- POSTS:END -->
 
 ## What I work with
