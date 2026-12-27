@@ -22,11 +22,11 @@ Sohan is a Power Platform Developer and Solution Builder who designs and builds 
 From **The Fusion Platform by Sohan**: practical Power Platform insights, tutorials and architecture thinking.
 
 <!-- POSTS:START -->
+- [The most important part of my IT help agent was the list of things it refuses](https://srs014.github.io/writing/agent-refusals-bangla/) · 26 December 2026
+- [MCP, knowledge or a connector? How my agent should reach Dataverse](https://srs014.github.io/writing/agent-tool-list-security/) · 26 December 2026
+- [Let AI read the document, let rules decide: order acknowledgment matching](https://srs014.github.io/writing/ai-reads-rules-decide/) · 26 December 2026
 - [Before you build: the discovery call and options memo behind a bill copy automation](https://srs014.github.io/writing/before-you-build-bill-copy-options-memo/) · 26 December 2026
-- [No signal in the lift shaft: what happens to the request?](https://srs014.github.io/writing/offline-site-requests-no-signal/) · 19 December 2026
-- [Fix your HR policies before you ground the agent](https://srs014.github.io/writing/hr-faq-agent-grounding-over-generation/) · 16 December 2026
-- [The model can fill in your form. Let the topic run it.](https://srs014.github.io/writing/purchase-request-agent-model-fills-the-form/) · 16 December 2026
-- [When to Use Code Components in Canvas Apps](https://thefusionplatform.wordpress.com/2026/10/19/when-to-use-code-components-in-canvas-apps/) · 19 October 2026
+- [My environments expire in 30 days. Here's the ALM that makes that a non-issue](https://srs014.github.io/writing/environments-expire-alm/) · 26 December 2026
 <!-- POSTS:END -->
 
 ## What I work with
